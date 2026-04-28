@@ -1,0 +1,37 @@
+#Sal's Shipping
+
+#Ground Shipping
+weight = 41.5
+
+gs= "Ground Shipping: $"
+
+cost = 20 
+
+if (weight <= 2):
+ print(gs, cost + 1.50 * weight)
+elif (weight <=6>2):
+ print(gs, cost + 3 * weight)
+elif (weight <=10>6):
+ print(gs, cost + 4 * weight)
+else:
+ print(gs, cost + 4.75 * weight)
+
+#Ground Shipping Premium
+extra_cost = 125
+gsp = "Ground Shipping: $"
+print(gsp, extra_cost)
+
+#Drone Shipping
+weight = 41.5
+
+ds = "Drone Shipping: $"
+
+if (weight <= 2):
+ print(ds, 4.50 * weight)
+elif (weight <=6>2):
+ print (ds, 9 * weight)
+elif (weight <=10>6):
+ print(ds, 12 * weight)
+else:
+ print(ds, 14.25 * weight)
+
